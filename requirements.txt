@@ -1,0 +1,8 @@
+fastapi
+httpx
+openai>=1.50
+PlayerokAPI==0.2.0
+requests
+beautifulsoup4
+requests_toolbelt
+lxml
